@@ -1,6 +1,6 @@
 # Hi, I'm Kotton Grammer
 
-I'm an entrepreneur, software developer, SEO and AI visibility founder, author, and deep-house artist (100% Kotton), based in Miami and Orlando, Florida.
+I'm an entrepreneur focused on small business visibility, software builder, author, and deep-house artist (100% Kotton), based in Miami and Orlando, Florida.
 
 ## What I build
 - **AI SISTEM** ([sistem.ai](https://sistem.ai)): software that shows a business what AI assistants like ChatGPT and Gemini tell customers about it, and which competitors they recommend instead.

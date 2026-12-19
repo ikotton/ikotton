@@ -13,11 +13,11 @@ I'm an entrepreneur focused on small business visibility, software builder, auth
 - *Your Name. Their Verdict.: The Do-It-Yourself Guide to Online Reputation Management* (2026): [Amazon](https://www.amazon.com/dp/B0HMNCML1P)
 
 ## Music
-I record deep house as **100% Kotton**, a verified artist on Spotify, YouTube and Amazon Music. Official music site: [100kotton.com](https://100kotton.com)
+I record deep house as **100% Kotton**, a verified artist on Spotify, YouTube and Amazon Music. Official music site: [100kotton.com](https://www.100kotton.com/)
 
 ## Find me
 - Website: [kotton.io](https://kotton.io)
-- Music: [100kotton.com](https://100kotton.com)
+- Music: [100kotton.com](https://www.100kotton.com/)
 - X: [@iKotton](https://x.com/iKotton)
 - LinkedIn: [linkedin.com/in/kotton](https://www.linkedin.com/in/kotton/)
 - Books: [Amazon author page](https://www.amazon.com/stores/Kotton-Grammer/author/B0HN3RJC43) · [Open Library](https://openlibrary.org/authors/OL16639203A/Kotton_Grammer)
